@@ -1,6 +1,6 @@
 # Reddit Comment Cleanup
 
-A script to bulk delete Reddit comments older than a certain age using Playwright and Chrome DevTools Protocol.
+A script to bulk delete Reddit comments older than a certain age using Playwright and Chrome DevTools Protocol, partially developed with help of LLM
 
 ## Prerequisites
 
